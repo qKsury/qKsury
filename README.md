@@ -1,6 +1,8 @@
 <img src="./banner.png" width="100%" alt="A passing train at a violet-lit station">
 
-I study statistics and build computer vision models with PyTorch. I use Python and SQL to explore data and test hypotheses.
+I'm a student interested in **data analysis** and **computer vision**. I use SQL and Python to explore data, and I'm studying statistics to understand how much of a difference between groups could be due to chance.
+
+Photography is where my interest in computer vision gets practical. How much noise can I remove from a photo without losing fine detail? In my [image denoising project](https://github.com/qKsury/image-restoration-cnn), I train a convolutional network in PyTorch to predict the noise, then subtract it from the original image.
 
 ![Python](https://img.shields.io/badge/Python-245AA8?style=for-the-badge&logo=python&logoColor=FFD343)
 ![SQL](https://img.shields.io/badge/SQL-69C9C6?style=for-the-badge&logo=postgresql&logoColor=101820)
@@ -8,13 +10,6 @@ I study statistics and build computer vision models with PyTorch. I use Python a
 ![NumPy](https://img.shields.io/badge/NumPy-2453AC?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-865884?style=for-the-badge)
 ![PyTorch](https://img.shields.io/badge/PyTorch-C54230?style=for-the-badge&logo=pytorch&logoColor=white)
-
-| Area | Tools & methods |
-| :--- | :--- |
-| **Data analysis** | `SQL` `pandas` `NumPy` |
-| **Statistics** | `Probability` `Hypothesis testing` |
-| **Visualization** | `Matplotlib` `Seaborn` |
-| **Computer vision** | `PyTorch` `CNNs` |
 
 ### Activity
 
