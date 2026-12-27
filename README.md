@@ -1,16 +1,21 @@
-## Hi there 👋
+<img src="./banner.png" width="100%" alt="A passing train at a violet-lit station">
 
-<!--
-**qKsury/qKsury** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study statistics and build computer vision models with PyTorch. I use Python and SQL to explore data and test hypotheses.
 
-Here are some ideas to get you started:
+![Python](https://img.shields.io/badge/Python-245AA8?style=for-the-badge&logo=python&logoColor=FFD343)
+![SQL](https://img.shields.io/badge/SQL-69C9C6?style=for-the-badge&logo=postgresql&logoColor=101820)
+![pandas](https://img.shields.io/badge/pandas-5044A0?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-2453AC?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-865884?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-C54230?style=for-the-badge&logo=pytorch&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Tools & methods |
+| :--- | :--- |
+| **Data analysis** | `SQL` `pandas` `NumPy` |
+| **Statistics** | `Probability` `Hypothesis testing` |
+| **Visualization** | `Matplotlib` `Seaborn` |
+| **Computer vision** | `PyTorch` `CNNs` `U-Net` |
+
+### Activity
+
+[![GitHub contributions](https://ghchart.rshah.org/9856bf/qKsury)](https://github.com/qKsury?tab=overview)
