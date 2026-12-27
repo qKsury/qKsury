@@ -14,7 +14,7 @@ I study statistics and build computer vision models with PyTorch. I use Python a
 | **Data analysis** | `SQL` `pandas` `NumPy` |
 | **Statistics** | `Probability` `Hypothesis testing` |
 | **Visualization** | `Matplotlib` `Seaborn` |
-| **Computer vision** | `PyTorch` `CNNs` `U-Net` |
+| **Computer vision** | `PyTorch` `CNNs` |
 
 ### Activity
 
